@@ -1,0 +1,42 @@
+{
+  "run": "Dark Factory Final",
+  "room_id": "d38384aa-0d4b-4330-b0e3-c21b8fd02dd3",
+  "window_utc": {
+    "start": "2026-12-16T11:31:00Z",
+    "end": "2026-12-16T12:44:00Z",
+    "note": "19:31-20:43 Asia/Shanghai, the formal run from the single human dispatch to all four stages verified complete"
+  },
+  "source": "GitHub Copilot CLI session store (assistant_usage_events) on the factory host, exported 2026-12-20",
+  "harness": "GitHub Copilot CLI (pay-as-you-go, no card on file, no overage cap)",
+  "models": [
+    {
+      "model": "gpt-6-luna",
+      "requests": 690,
+      "input_tokens": 84540914,
+      "output_tokens": 595141,
+      "cache_read_tokens": 82257501,
+      "cache_write_tokens": 2253818,
+      "reasoning_tokens": 395694,
+      "total_nano_aiu": 140483226000
+    },
+    {
+      "model": "mai-code-2-flash",
+      "requests": 100,
+      "input_tokens": 12210508,
+      "output_tokens": 30618,
+      "cache_read_tokens": 11866112,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 9847,
+      "total_nano_aiu": 16840972000
+    }
+  ],
+  "totals": {
+    "requests": 790,
+    "input_tokens": 96751422,
+    "output_tokens": 625759,
+    "cache_read_tokens": 94123613,
+    "cache_write_tokens": 2253818,
+    "reasoning_tokens": 405541,
+    "total_nano_aiu": 157324198000
+  }
+}
